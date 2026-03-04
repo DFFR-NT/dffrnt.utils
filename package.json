@@ -29,7 +29,7 @@
 		"app-root-path": "2.0.1",
 		"colors": "1.2.1",
 		"harmony-reflect": "1.6.0",
-		"immutable": "3.8.2",
+		"immutable": "4.3.8",
 		"immutablediff": "0.4.4",
 		"longjohn": "0.2.12",
 		"moment": "2.22.2",
